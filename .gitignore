@@ -1,0 +1,7 @@
+
+.git.bak/
+content/.obsidian/
+node_modules/
+.quartz/
+tsconfig.tsbuildinfo
+public/
