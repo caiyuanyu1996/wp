@@ -8,7 +8,16 @@ Build notes for WordPress, focused on the **FSE / block editor** stack: block th
 
 ## Start here
 
-- _(no notes yet — add your first page under `content/`)_
+- [[fse/index|FSE & Block Editor]] — block themes, templates, parts, patterns, global styles
+- [[acf/index|ACF & Custom Fields]] — field types, groups, and relationship fields
+- [[cpt-taxonomy/index|CPT & Taxonomy]] — registering types, taxonomies, and wiring them together
+- [[hooks/index|Hooks]] — actions, filters, priority and arguments
+
+## Backend vs frontend
+
+- **Backend** — registration, field groups, location rules, and the admin experience.
+- **Frontend** — templates, parts, blocks, and reading stored values back into the layout.
+- Each note below labels which side it lives on, so the two don't get mixed.
 
 ## Related sites
 
